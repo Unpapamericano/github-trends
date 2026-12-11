@@ -1,5 +1,16 @@
 # GitHub Trends
 
+Explore the API and frontend behind the customizable GitHub profile cards.
+
+This repository is a fork of [avgupta456/github-trends](https://github.com/avgupta456/github-trends). The upstream documentation follows.
+
+## Start here
+
+- [docs/API.md](docs/API.md)
+- [frontend/README.md](frontend/README.md)
+- [backend/README.md](backend/README.md)
+
+
 ## SPECIAL: GitHub Wrapped
 
 Check out your GitHub Wrapped at `githubwrapped.io`!
@@ -60,3 +71,7 @@ See [docs/CONTRIBUTING.md](https://github.com/avgupta456/github-trends/blob/main
 ## Acknowledgements
 
 Much inspiration was taken from [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats). If you haven't already, check it out and give it a star!
+
+## License
+
+See the [repository license](LICENSE).
